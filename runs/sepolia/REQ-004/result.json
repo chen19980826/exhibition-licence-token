@@ -1,0 +1,6 @@
+{
+  "mode": "simulation, no transaction sent",
+  "blockNumber": 12445033,
+  "gateDecision": "REJECT",
+  "contractResponse": "reverts with QuotaExceeded(3)"
+}

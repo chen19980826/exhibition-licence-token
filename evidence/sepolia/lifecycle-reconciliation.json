@@ -1,0 +1,745 @@
+{
+  "chainId": 11155111,
+  "licence": "0x7237a855e4a77001715Db5954EBA5d5A7A392982",
+  "token": "0xf74AFd7A9D1592Df9fb02EffF2445f2eA2E23304",
+  "reconciled": true,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Holder B pays Holder A 55 tGBP",
+      "tx": "0x4214170c64ccfb464dc273d598b19bf44c1985bac60b3ddff0c67e5892295487",
+      "block": 12445043,
+      "sender": "HOLDER_B",
+      "function": "transfer(address,uint256)",
+      "args": [
+        "0xC0540C70ef397c0aCDAE6a3FD414eBA98dEab938",
+        "55000000000000000000"
+      ],
+      "gasUsed": "42903",
+      "checks": {
+        "transaction succeeded": true,
+        "expected sender and function": true,
+        "A received 55": true,
+        "B paid 55": true,
+        "escrow equals fees of unactivated licences": true
+      },
+      "before": {
+        "block": 12445042,
+        "tGBP": {
+          "LICENSOR": "0.0",
+          "OPERATOR": "0.0",
+          "HOLDER_A": "80.0",
+          "HOLDER_B": "140.0",
+          "escrow": "180.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "2": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "180.0",
+        "outstanding": 3,
+        "allowanceB": "60.0",
+        "withdrawn": false
+      },
+      "after": {
+        "block": 12445043,
+        "tGBP": {
+          "LICENSOR": "0.0",
+          "OPERATOR": "0.0",
+          "HOLDER_A": "135.0",
+          "HOLDER_B": "85.0",
+          "escrow": "180.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "2": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "180.0",
+        "outstanding": 3,
+        "allowanceB": "60.0",
+        "withdrawn": false
+      }
+    },
+    {
+      "step": 2,
+      "title": "Holder B clears the allowance",
+      "tx": "0xe0c58b10c5ef705d9558cf562c4eb75106770d27135f6392a025f62934277833",
+      "block": 12445045,
+      "sender": "HOLDER_B",
+      "function": "approve(address,uint256)",
+      "args": [
+        "0x7237a855e4a77001715Db5954EBA5d5A7A392982",
+        "0"
+      ],
+      "gasUsed": "24236",
+      "checks": {
+        "transaction succeeded": true,
+        "expected sender and function": true,
+        "allowance went from 60 to 0": true,
+        "escrow equals fees of unactivated licences": true
+      },
+      "before": {
+        "block": 12445044,
+        "tGBP": {
+          "LICENSOR": "0.0",
+          "OPERATOR": "0.0",
+          "HOLDER_A": "135.0",
+          "HOLDER_B": "85.0",
+          "escrow": "180.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "2": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "180.0",
+        "outstanding": 3,
+        "allowanceB": "60.0",
+        "withdrawn": false
+      },
+      "after": {
+        "block": 12445045,
+        "tGBP": {
+          "LICENSOR": "0.0",
+          "OPERATOR": "0.0",
+          "HOLDER_A": "135.0",
+          "HOLDER_B": "85.0",
+          "escrow": "180.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "2": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "180.0",
+        "outstanding": 3,
+        "allowanceB": "0.0",
+        "withdrawn": false
+      }
+    },
+    {
+      "step": 3,
+      "title": "Holder A transfers licence #1 to Holder B",
+      "tx": "0xcb16f02b79f5ad57523500bfce4feda3678164fb4ff903c65c61e111100a298d",
+      "block": 12445050,
+      "sender": "HOLDER_A",
+      "function": "transferFrom(address,address,uint256)",
+      "args": [
+        "0xC0540C70ef397c0aCDAE6a3FD414eBA98dEab938",
+        "0xa847ad698b407Bb89D0Ca410118faFdBb792b6b7",
+        "1"
+      ],
+      "gasUsed": "69732",
+      "checks": {
+        "transaction succeeded": true,
+        "expected sender and function": true,
+        "owner changed from A to B": true,
+        "escrow unchanged": true,
+        "escrow equals fees of unactivated licences": true
+      },
+      "before": {
+        "block": 12445049,
+        "tGBP": {
+          "LICENSOR": "0.0",
+          "OPERATOR": "0.0",
+          "HOLDER_A": "135.0",
+          "HOLDER_B": "85.0",
+          "escrow": "180.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "2": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "180.0",
+        "outstanding": 3,
+        "allowanceB": "0.0",
+        "withdrawn": false
+      },
+      "after": {
+        "block": 12445050,
+        "tGBP": {
+          "LICENSOR": "0.0",
+          "OPERATOR": "0.0",
+          "HOLDER_A": "135.0",
+          "HOLDER_B": "85.0",
+          "escrow": "180.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "2": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "180.0",
+        "outstanding": 3,
+        "allowanceB": "0.0",
+        "withdrawn": false
+      }
+    },
+    {
+      "step": 4,
+      "title": "Holder A leaves licence #2",
+      "tx": "0x73675a715426eb879a137489d1fec87c1a125e58370ee4ea412015875cf70e26",
+      "block": 12445053,
+      "sender": "HOLDER_A",
+      "function": "redeem(uint256)",
+      "args": [
+        "2"
+      ],
+      "gasUsed": "212274",
+      "checks": {
+        "transaction succeeded": true,
+        "expected sender and function": true,
+        "A received 48": true,
+        "operator received 12": true,
+        "token #2 burned and marked Redeemed": true,
+        "outstanding fell by 1": true,
+        "escrow equals fees of unactivated licences": true
+      },
+      "before": {
+        "block": 12445052,
+        "tGBP": {
+          "LICENSOR": "0.0",
+          "OPERATOR": "0.0",
+          "HOLDER_A": "135.0",
+          "HOLDER_B": "85.0",
+          "escrow": "180.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "2": {
+            "state": "Issued",
+            "owner": "HOLDER_A",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "180.0",
+        "outstanding": 3,
+        "allowanceB": "0.0",
+        "withdrawn": false
+      },
+      "after": {
+        "block": 12445053,
+        "tGBP": {
+          "LICENSOR": "0.0",
+          "OPERATOR": "12.0",
+          "HOLDER_A": "183.0",
+          "HOLDER_B": "85.0",
+          "escrow": "120.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "2": {
+            "state": "Redeemed",
+            "owner": null,
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "120.0",
+        "outstanding": 2,
+        "allowanceB": "0.0",
+        "withdrawn": false
+      }
+    },
+    {
+      "step": 5,
+      "title": "Holder B activates licence #1",
+      "tx": "0x3d56b2db33094aa6f70741be0564ea7734ce810924cf37ea6064f4540717ae29",
+      "block": 12445060,
+      "sender": "HOLDER_B",
+      "function": "activate(uint256,bytes32)",
+      "args": [
+        "1",
+        "0x33162e2c31ba3b55d748cbb8edfb334f779d7ecbe3516f40798e3acc2ffe9162"
+      ],
+      "gasUsed": "311351",
+      "checks": {
+        "transaction succeeded": true,
+        "expected sender and function": true,
+        "licensor received 48": true,
+        "operator received 12": true,
+        "term is 365 days": true,
+        "exhibition recorded": true,
+        "escrow equals fees of unactivated licences": true
+      },
+      "before": {
+        "block": 12445059,
+        "tGBP": {
+          "LICENSOR": "0.0",
+          "OPERATOR": "12.0",
+          "HOLDER_A": "183.0",
+          "HOLDER_B": "85.0",
+          "escrow": "120.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "2": {
+            "state": "Redeemed",
+            "owner": null,
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "120.0",
+        "outstanding": 2,
+        "allowanceB": "0.0",
+        "withdrawn": false
+      },
+      "after": {
+        "block": 12445060,
+        "tGBP": {
+          "LICENSOR": "48.0",
+          "OPERATOR": "24.0",
+          "HOLDER_A": "183.0",
+          "HOLDER_B": "85.0",
+          "escrow": "60.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Active",
+            "owner": "HOLDER_B",
+            "activatedAt": 1798664280,
+            "expiresAt": 1830200280,
+            "exhibitionId": "0x33162e2c31ba3b55d748cbb8edfb334f779d7ecbe3516f40798e3acc2ffe9162"
+          },
+          "2": {
+            "state": "Redeemed",
+            "owner": null,
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "60.0",
+        "outstanding": 2,
+        "allowanceB": "0.0",
+        "withdrawn": false
+      }
+    },
+    {
+      "step": 6,
+      "title": "Licensor withdraws the authorisation",
+      "tx": "0x16589e79fa2dd47d1e00b1a85b15cfdaa0674b381019013930dc7e0b6a78aed7",
+      "block": 12445065,
+      "sender": "LICENSOR",
+      "function": "withdrawAuthorisation(bytes32)",
+      "args": [
+        "0xbe79347df83e23fef08321d00dae5f289cddcf497bfbabd3cc62d30eaf8a8361"
+      ],
+      "gasUsed": "31995",
+      "checks": {
+        "transaction succeeded": true,
+        "expected sender and function": true,
+        "authorisation withdrawn": true,
+        "active licence #1 unchanged": true,
+        "escrow equals fees of unactivated licences": true
+      },
+      "before": {
+        "block": 12445064,
+        "tGBP": {
+          "LICENSOR": "48.0",
+          "OPERATOR": "24.0",
+          "HOLDER_A": "183.0",
+          "HOLDER_B": "85.0",
+          "escrow": "60.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Active",
+            "owner": "HOLDER_B",
+            "activatedAt": 1798664280,
+            "expiresAt": 1830200280,
+            "exhibitionId": "0x33162e2c31ba3b55d748cbb8edfb334f779d7ecbe3516f40798e3acc2ffe9162"
+          },
+          "2": {
+            "state": "Redeemed",
+            "owner": null,
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "60.0",
+        "outstanding": 2,
+        "allowanceB": "0.0",
+        "withdrawn": false
+      },
+      "after": {
+        "block": 12445065,
+        "tGBP": {
+          "LICENSOR": "48.0",
+          "OPERATOR": "24.0",
+          "HOLDER_A": "183.0",
+          "HOLDER_B": "85.0",
+          "escrow": "60.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Active",
+            "owner": "HOLDER_B",
+            "activatedAt": 1798664280,
+            "expiresAt": 1830200280,
+            "exhibitionId": "0x33162e2c31ba3b55d748cbb8edfb334f779d7ecbe3516f40798e3acc2ffe9162"
+          },
+          "2": {
+            "state": "Redeemed",
+            "owner": null,
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "60.0",
+        "outstanding": 2,
+        "allowanceB": "0.0",
+        "withdrawn": true
+      }
+    },
+    {
+      "step": 7,
+      "title": "Holder B leaves licence #3 after withdrawal",
+      "tx": "0x741198dd15ffaddc6185e6889c39308bbf2fa75d9f7714d928d20167c647a271",
+      "block": 12445068,
+      "sender": "HOLDER_B",
+      "function": "redeem(uint256)",
+      "args": [
+        "3"
+      ],
+      "gasUsed": "105507",
+      "checks": {
+        "transaction succeeded": true,
+        "expected sender and function": true,
+        "B received the full 60": true,
+        "operator received 0": true,
+        "token #3 burned and marked Refunded": true,
+        "escrow equals fees of unactivated licences": true
+      },
+      "before": {
+        "block": 12445067,
+        "tGBP": {
+          "LICENSOR": "48.0",
+          "OPERATOR": "24.0",
+          "HOLDER_A": "183.0",
+          "HOLDER_B": "85.0",
+          "escrow": "60.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Active",
+            "owner": "HOLDER_B",
+            "activatedAt": 1798664280,
+            "expiresAt": 1830200280,
+            "exhibitionId": "0x33162e2c31ba3b55d748cbb8edfb334f779d7ecbe3516f40798e3acc2ffe9162"
+          },
+          "2": {
+            "state": "Redeemed",
+            "owner": null,
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Issued",
+            "owner": "HOLDER_B",
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "60.0",
+        "outstanding": 2,
+        "allowanceB": "0.0",
+        "withdrawn": true
+      },
+      "after": {
+        "block": 12445068,
+        "tGBP": {
+          "LICENSOR": "48.0",
+          "OPERATOR": "24.0",
+          "HOLDER_A": "183.0",
+          "HOLDER_B": "145.0",
+          "escrow": "0.0"
+        },
+        "licences": {
+          "1": {
+            "state": "Active",
+            "owner": "HOLDER_B",
+            "activatedAt": 1798664280,
+            "expiresAt": 1830200280,
+            "exhibitionId": "0x33162e2c31ba3b55d748cbb8edfb334f779d7ecbe3516f40798e3acc2ffe9162"
+          },
+          "2": {
+            "state": "Redeemed",
+            "owner": null,
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "3": {
+            "state": "Refunded",
+            "owner": null,
+            "activatedAt": 0,
+            "expiresAt": 0,
+            "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "escrowRequired": "0.0",
+        "outstanding": 1,
+        "allowanceB": "0.0",
+        "withdrawn": true
+      }
+    }
+  ],
+  "refusedAtEnd": {
+    "mode": "read-only calls, no transaction sent",
+    "block": 12445074,
+    "calls": [
+      {
+        "title": "Transfer the active licence #1",
+        "from": "HOLDER_B",
+        "function": "transferFrom",
+        "answer": "reverts with WrongState(2)"
+      },
+      {
+        "title": "Ask for a refund on the active licence #1",
+        "from": "HOLDER_B",
+        "function": "redeem",
+        "answer": "reverts with WrongState(2)"
+      },
+      {
+        "title": "Ask for a second refund on licence #3",
+        "from": "HOLDER_B",
+        "function": "redeem",
+        "answer": "reverts with WrongState(5)"
+      },
+      {
+        "title": "Issue a new licence under the withdrawn authorisation",
+        "from": "OPERATOR",
+        "function": "issue",
+        "answer": "reverts with AuthorisationIsWithdrawn()"
+      }
+    ]
+  },
+  "final": {
+    "block": 12445074,
+    "tGBP": {
+      "LICENSOR": "48.0",
+      "OPERATOR": "24.0",
+      "HOLDER_A": "183.0",
+      "HOLDER_B": "145.0",
+      "escrow": "0.0"
+    },
+    "licences": {
+      "1": {
+        "state": "Active",
+        "owner": "HOLDER_B",
+        "activatedAt": 1798664280,
+        "expiresAt": 1830200280,
+        "exhibitionId": "0x33162e2c31ba3b55d748cbb8edfb334f779d7ecbe3516f40798e3acc2ffe9162"
+      },
+      "2": {
+        "state": "Redeemed",
+        "owner": null,
+        "activatedAt": 0,
+        "expiresAt": 0,
+        "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "3": {
+        "state": "Refunded",
+        "owner": null,
+        "activatedAt": 0,
+        "expiresAt": 0,
+        "exhibitionId": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    "escrowRequired": "0.0",
+    "outstanding": 1,
+    "allowanceB": "0.0",
+    "withdrawn": true
+  },
+  "finalChecks": {
+    "HOLDER_A 183": true,
+    "HOLDER_B 145": true,
+    "LICENSOR 48": true,
+    "OPERATOR 24": true,
+    "escrow 0": true,
+    "balances add up to the total supply of 400": true,
+    "licence #1 active and held by B": true,
+    "one licence outstanding": true
+  }
+}

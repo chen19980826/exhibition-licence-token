@@ -1,0 +1,16 @@
+{
+  "mode": "read-only call, no transaction sent",
+  "chainId": 11155111,
+  "block": 12445019,
+  "from": "APPROVER",
+  "function": "issue",
+  "request": "REQ-002",
+  "answer": {
+    "error": "AccessControlUnauthorizedAccount",
+    "args": [
+      "0xf98e0496f77b0d1927c464bA3CA4Ece17F1e39B3",
+      "0x97667070c54ef182b0f5858b034beac1b6f3089aa2d3188bb1e8929f4fa9b929"
+    ],
+    "operatorRole": "0x97667070c54ef182b0f5858b034beac1b6f3089aa2d3188bb1e8929f4fa9b929"
+  }
+}

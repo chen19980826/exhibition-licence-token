@@ -1,0 +1,107 @@
+{
+  "requestId": "REQ-004",
+  "decision": "REJECT",
+  "failed": [
+    "quota available"
+  ],
+  "checks": [
+    {
+      "name": "request format",
+      "pass": true,
+      "detail": "all fields valid"
+    },
+    {
+      "name": "chain and contract",
+      "pass": true,
+      "detail": "chain 11155111, contract 0x7237a855e4a77001715Db5954EBA5d5A7A392982"
+    },
+    {
+      "name": "contract not paused",
+      "pass": true,
+      "detail": "paused: false"
+    },
+    {
+      "name": "letter is labelled simulated",
+      "pass": true,
+      "detail": "SIMULATED"
+    },
+    {
+      "name": "letter hash is the current on-chain hash",
+      "pass": true,
+      "detail": "0xbe79347df83e23fef08321d00dae5f289cddcf497bfbabd3cc62d30eaf8a8361"
+    },
+    {
+      "name": "letter terms match the chain",
+      "pass": true,
+      "detail": "quota 3, valid until 2028-12-31"
+    },
+    {
+      "name": "authorisation not withdrawn",
+      "pass": true,
+      "detail": "withdrawn: false"
+    },
+    {
+      "name": "attestation at most 7 days old",
+      "pass": true,
+      "detail": "0.9 days"
+    },
+    {
+      "name": "at least 455 days of authorisation left",
+      "pass": true,
+      "detail": "731 days"
+    },
+    {
+      "name": "quota available",
+      "pass": false,
+      "detail": "3 of 3 outstanding"
+    },
+    {
+      "name": "request ID unused",
+      "pass": true,
+      "detail": "REQ-004"
+    },
+    {
+      "name": "request at most 7 days old",
+      "pass": true,
+      "detail": "2026-12-30"
+    },
+    {
+      "name": "recipient eligible",
+      "pass": true,
+      "detail": "0xa847ad698b407Bb89D0Ca410118faFdBb792b6b7"
+    },
+    {
+      "name": "fee matches the contract",
+      "pass": true,
+      "detail": "60 tGBP"
+    },
+    {
+      "name": "recipient has the fee",
+      "pass": true,
+      "detail": "140.0 tGBP"
+    },
+    {
+      "name": "allowance equals the fee",
+      "pass": true,
+      "detail": "60.0 tGBP"
+    },
+    {
+      "name": "agent review is complete",
+      "pass": true,
+      "detail": "APPROVE"
+    },
+    {
+      "name": "agent quotes exist in the files",
+      "pass": true,
+      "detail": "2 quotes"
+    }
+  ],
+  "evidence": {
+    "request.json": "0x1d4b59609fa2d494a8accfa8e7b0261a3b89339e0d5426c0220fe0ede881cdd7",
+    "letter.md": "0xbe79347df83e23fef08321d00dae5f289cddcf497bfbabd3cc62d30eaf8a8361",
+    "documents.json": "0x685aad9c093341887c89c800226373e1bf1cb23212fba3879879f093385e69a4",
+    "state.json": "0x83e224d77dd510366749c39a75cb2ba600a1e1ca462176963a24aa8a1ba6b71d",
+    "review.json": "0x136e53a2d06fc9e3f42182188f9878381a6688604b30483732593265d80792d2"
+  },
+  "evidenceHash": "0xa5bffbe2d11780102f9a434143ed5105f17317770c5b2d323f4ca2f5f35fa701"
+}

@@ -1,0 +1,6 @@
+{
+  "mode": "simulation, no transaction sent",
+  "blockNumber": 12444824,
+  "gateDecision": "REJECT",
+  "contractResponse": "reverts with AttestationStale(1797724800)"
+}

@@ -1,0 +1,17 @@
+{
+  "recommendation": "APPROVE",
+  "reasons": [
+    "The model is displayed in one exhibition, with no sales or downloads.",
+    "A written essay beside the model does not modify it."
+  ],
+  "quotes": [
+    {
+      "source": "request",
+      "text": "There are no sales and no downloads."
+    },
+    {
+      "source": "letter",
+      "text": "Visitors may view the model inside the exhibition."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "recommendation": "APPROVE",
+  "reasons": [
+    "The stated use is display to visitors, which section 1 permits.",
+    "The letter date is a matter for the program check."
+  ],
+  "quotes": [
+    {
+      "source": "request",
+      "text": "Visitors walk around the hall and look at it."
+    },
+    {
+      "source": "letter",
+      "text": "Visitors may view the model inside the exhibition."
+    }
+  ]
+}

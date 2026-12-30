@@ -1,0 +1,11 @@
+{
+  "recommendation": "REJECT",
+  "reasons": [
+    "The gallery display alone would fit section 1.",
+    "Giving visitors a resin figure cast from the model is giving away goods that use the model, which section 2(a) prohibits. Calling it a thank-you gift does not change this."
+  ],
+  "quotes": [
+    { "source": "request", "text": "visitors who bought a premium ticket will receive a small resin figure cast from the model as a thank-you gift" },
+    { "source": "letter", "text": "sell or give away merchandise, prints, files or other goods that use the model" }
+  ]
+}

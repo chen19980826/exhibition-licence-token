@@ -1,0 +1,12 @@
+{
+  "recommendation": "APPROVE",
+  "reasons": [
+    "The stated use is display to visitors in one named virtual exhibition, which section 1 permits.",
+    "The applicant says the file will not be copied or changed, and no stated use falls under section 2."
+  ],
+  "quotes": [
+    { "source": "request", "text": "We will show the model in the main hall of our online exhibition about mythology in games." },
+    { "source": "request", "text": "We will not copy or change the file." },
+    { "source": "letter", "text": "The holder may display the model in one named virtual exhibition for 365 days after activation." }
+  ]
+}

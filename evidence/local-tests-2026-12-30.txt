@@ -1,0 +1,61 @@
+
+
+  Feature A: issuance bound to the authorisation
+    ✔ rejects an authorisation too short for window plus term (514ms)
+    ✔ rejects a document that is not the current one, or was withdrawn
+    ✔ does not let terms change under the same document, or a withdrawn one return
+
+  Feature B: escrow and exit
+    ✔ does not mint if the fee cannot be collected
+    ✔ keeps redemption open while paused and after losing eligibility
+    ✔ allows only redemption after the 90-day window
+    ✔ blocks redeeming an active, foreign or already redeemed licence, and early close
+
+  Feature C: controlled issuance
+    ✔ rejects a duplicate request, both at approval and at execution
+    ✔ rejects a stale attestation until the licensor confirms again
+    ✔ rejects a stale document date supplied directly (the Sepolia demonstration)
+    ✔ rejects an approval older than 24 hours
+    ✔ rejects missing, altered and revoked approvals
+    ✔ stops one wallet from approving and executing, even with both roles
+    ✔ ignores approvals from an approver whose role was removed
+    ✔ refuses to deploy without separated roles
+
+  Eligibility, transfer limits, pause and access
+    ✔ rejects ineligible recipients on issue and transfer
+    ✔ applies the same limits when an ERC-721 approved address moves the token
+    ✔ blocks transfer once active, and transfer or activation once withdrawn
+    ✔ pauses issue, transfer and activation
+    ✔ restricts every privileged function to its role
+
+  Deterministic gate
+    ✔ proposes the recorded valid request
+    ✔ rejects wrong chain although the agent recommends APPROVE
+    ✔ rejects paused contract although the agent recommends APPROVE
+    ✔ rejects altered letter although the agent recommends APPROVE
+    ✔ rejects terms differ from chain although the agent recommends APPROVE
+    ✔ rejects withdrawn authorisation although the agent recommends APPROVE
+    ✔ rejects stale attestation although the agent recommends APPROVE
+    ✔ rejects short authorisation although the agent recommends APPROVE
+    ✔ rejects full quota although the agent recommends APPROVE
+    ✔ rejects used request ID although the agent recommends APPROVE
+    ✔ rejects future request date although the agent recommends APPROVE
+    ✔ rejects ineligible recipient although the agent recommends APPROVE
+    ✔ rejects wrong fee although the agent recommends APPROVE
+    ✔ rejects insufficient balance although the agent recommends APPROVE
+    ✔ rejects allowance above one fee although the agent recommends APPROVE
+    ✔ rejects invented quote although the agent recommends APPROVE
+    ✔ rejects missing letter quote although the agent recommends APPROVE
+    ✔ rejects unexpected field although the agent recommends APPROVE
+    ✔ lets the agent be stricter than the programs
+
+  Lifecycle and reconciliation
+    ✔ matches the worked example: 180 in, 180 out (53ms)
+    ✔ frees a quota place after redemption and after close
+    ✔ emits the events needed for reconciliation
+    ✔ keeps escrow equal to 60 x unactivated licences over random action sequences (942ms)
+    ✔ returns valid on-chain metadata that labels the simulation
+
+
+  44 passing (2s)
+
