@@ -1,0 +1,8 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "rpcUrl": "https://ethereum-sepolia-rpc.publicnode.com",
+  "licence": "",
+  "token": "",
+  "wallets": { "ADMIN": "0x", "LICENSOR": "0x", "APPROVER": "0x", "OPERATOR": "0x", "HOLDER_A": "0x", "HOLDER_B": "0x" }
+}

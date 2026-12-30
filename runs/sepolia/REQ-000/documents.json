@@ -1,0 +1,12 @@
+{
+  "requestHash": "0xf1796f5bdd589dd7f893d9957d89b2e519caede4df3ccb88240a2e1bda14f85a",
+  "letterHash": "0x82f5e1f4993f52efd5acb4e2e109bce3ced0e71c8f3a3fba3f0857d20da3816a",
+  "terms": {
+    "documentId": "SIM-AUTH-2026-12",
+    "documentDate": "2026-12-20",
+    "validUntil": "2028-12-31",
+    "quota": "3",
+    "status": "SIMULATED"
+  },
+  "requestFormatErrors": []
+}

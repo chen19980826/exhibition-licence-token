@@ -1,0 +1,6 @@
+{
+  "mode": "simulation, no transaction sent",
+  "blockNumber": 12444838,
+  "gateDecision": "REJECT",
+  "contractResponse": "reverts with NotApproved(0x1c49310ff8ebc4dbdae55f3e2cac745264fb1d990f6e4f8d1a2fa49d178785d5)"
+}

@@ -1,0 +1,19 @@
+{
+  "contract": "TestGBP",
+  "address": "0xf74AFd7A9D1592Df9fb02EffF2445f2eA2E23304",
+  "chainId": 11155111,
+  "codeMatchesTestedBuild": true,
+  "immutablePositionsIgnored": 0,
+  "settings": {
+    "owner is ADMIN": true,
+    "symbol is tGBP, 18 decimals": true
+  },
+  "deployment": {
+    "tx": "0x4b469ff3257ef1f8ef8cef098125165ef7f1564b997bb05dffa71f9fe5c0d677",
+    "block": 12444712,
+    "from": "0xAF6f8B464d366797A6F2d5b65d09D63fc7A52127",
+    "created": "0xf74AFd7A9D1592Df9fb02EffF2445f2eA2E23304",
+    "status": 1,
+    "gasUsed": "3920040"
+  }
+}

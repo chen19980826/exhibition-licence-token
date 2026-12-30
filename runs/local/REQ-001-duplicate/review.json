@@ -1,0 +1,17 @@
+{
+  "recommendation": "APPROVE",
+  "reasons": [
+    "The stated use is display without sales or downloads, which section 1 permits.",
+    "Whether the request ID was used is a matter for the program check."
+  ],
+  "quotes": [
+    {
+      "source": "request",
+      "text": "There are no sales and no downloads."
+    },
+    {
+      "source": "letter",
+      "text": "Visitors may view the model inside the exhibition."
+    }
+  ]
+}

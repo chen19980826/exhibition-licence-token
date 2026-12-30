@@ -1,0 +1,11 @@
+{
+  "recommendation": "APPROVE",
+  "reasons": [
+    "The stated use is display in one named VR exhibition with no sales or downloads, which section 1 permits.",
+    "This covers the purpose only; whether the request ID has been used before is decided by the program check."
+  ],
+  "quotes": [
+    { "source": "request", "text": "The model is displayed beside a written essay. There are no sales and no downloads." },
+    { "source": "letter", "text": "The holder may display the model in one named virtual exhibition for 365 days after activation." }
+  ]
+}

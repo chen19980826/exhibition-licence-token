@@ -1,0 +1,25 @@
+{
+  "chainId": 31337,
+  "licence": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+  "blockNumber": 33,
+  "blockTimestamp": 1798978058,
+  "blockTime": "2027-01-03T12:07:38.000Z",
+  "currentAuthorisation": "0x82f5e1f4993f52efd5acb4e2e109bce3ced0e71c8f3a3fba3f0857d20da3816a",
+  "authorisation": {
+    "documentDate": "1797724800",
+    "validUntil": "1861833600",
+    "quota": "3",
+    "withdrawn": false
+  },
+  "outstanding": "0",
+  "issuedCount": "0",
+  "lastTokenId": "0",
+  "paused": false,
+  "fee": "60000000000000000000",
+  "requestUsed": false,
+  "recipientEligible": true,
+  "recipientBalance": "200000000000000000000",
+  "recipientAllowance": "60000000000000000000",
+  "escrowBalance": "0",
+  "escrowRequired": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "recommendation": "APPROVE",
+  "reasons": [
+    "The stated use is display in one named virtual gallery, which section 1 permits.",
+    "Section 1 allows an entry fee, so the 2 GBP charge is within the terms.",
+    "Visitors cannot download the model, so no file is given away under section 2(a)."
+  ],
+  "quotes": [
+    { "source": "request", "text": "Entry costs 2 GBP. Visitors can view it from all sides but cannot download it." },
+    { "source": "letter", "text": "The exhibition may charge an entry fee." }
+  ]
+}

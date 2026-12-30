@@ -1,0 +1,69 @@
+{
+  "mode": "transaction",
+  "tx": "0xbf7a205b30204cf539e20070281befc5e2fcf3a9d719d5a22b889afe82f9d7fe",
+  "blockNumber": 40,
+  "tokenId": "2",
+  "reconciled": true,
+  "checks": {
+    "transaction succeeded": true,
+    "sent to the configured contract": true,
+    "event matches the approved request": true,
+    "event matches the approved content": true,
+    "recipient holds the new token": true,
+    "outstanding rose by 1": true,
+    "escrow rose by 60 tGBP": true,
+    "recipient paid 60 tGBP": true,
+    "escrow covers all unactivated licences": true,
+    "request ID is now used": true
+  },
+  "before": {
+    "chainId": 31337,
+    "licence": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+    "blockNumber": 39,
+    "blockTimestamp": 1798978066,
+    "blockTime": "2027-01-03T12:07:46.000Z",
+    "currentAuthorisation": "0xbe79347df83e23fef08321d00dae5f289cddcf497bfbabd3cc62d30eaf8a8361",
+    "authorisation": {
+      "documentDate": "1798588800",
+      "validUntil": "1861833600",
+      "quota": "3",
+      "withdrawn": false
+    },
+    "outstanding": "1",
+    "issuedCount": "1",
+    "lastTokenId": "1",
+    "paused": false,
+    "fee": "60000000000000000000",
+    "requestUsed": false,
+    "recipientEligible": true,
+    "recipientBalance": "140000000000000000000",
+    "recipientAllowance": "60000000000000000000",
+    "escrowBalance": "60000000000000000000",
+    "escrowRequired": "60000000000000000000"
+  },
+  "after": {
+    "chainId": 31337,
+    "licence": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+    "blockNumber": 40,
+    "blockTimestamp": 1798978067,
+    "blockTime": "2027-01-03T12:07:47.000Z",
+    "currentAuthorisation": "0xbe79347df83e23fef08321d00dae5f289cddcf497bfbabd3cc62d30eaf8a8361",
+    "authorisation": {
+      "documentDate": "1798588800",
+      "validUntil": "1861833600",
+      "quota": "3",
+      "withdrawn": false
+    },
+    "outstanding": "2",
+    "issuedCount": "2",
+    "lastTokenId": "2",
+    "paused": false,
+    "fee": "60000000000000000000",
+    "requestUsed": true,
+    "recipientEligible": true,
+    "recipientBalance": "80000000000000000000",
+    "recipientAllowance": "0",
+    "escrowBalance": "120000000000000000000",
+    "escrowRequired": "120000000000000000000"
+  }
+}

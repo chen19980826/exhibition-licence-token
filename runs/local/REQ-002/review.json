@@ -1,0 +1,17 @@
+{
+  "recommendation": "APPROVE",
+  "reasons": [
+    "The model is shown in one gallery and cannot be downloaded.",
+    "Section 1 expressly allows an entry fee."
+  ],
+  "quotes": [
+    {
+      "source": "request",
+      "text": "Visitors can view it from all sides but cannot download it."
+    },
+    {
+      "source": "letter",
+      "text": "The exhibition may charge an entry fee."
+    }
+  ]
+}

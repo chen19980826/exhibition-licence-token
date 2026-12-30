@@ -1,0 +1,11 @@
+{
+  "recommendation": "APPROVE",
+  "reasons": [
+    "The stated use is a guided virtual tour in which visitors look at the model, which section 1 permits.",
+    "No stated use falls under section 2. This covers the purpose only; the number of licences outstanding is decided by the program check."
+  ],
+  "quotes": [
+    { "source": "request", "text": "The guide talks about the character while visitors look at the model." },
+    { "source": "letter", "text": "Visitors may view the model inside the exhibition." }
+  ]
+}

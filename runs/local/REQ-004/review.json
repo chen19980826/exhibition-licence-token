@@ -1,0 +1,16 @@
+{
+  "recommendation": "APPROVE",
+  "reasons": [
+    "A guided tour in which visitors look at the model is display, which section 1 permits."
+  ],
+  "quotes": [
+    {
+      "source": "request",
+      "text": "The guide talks about the character while visitors look at the model."
+    },
+    {
+      "source": "letter",
+      "text": "Visitors may view the model inside the exhibition."
+    }
+  ]
+}

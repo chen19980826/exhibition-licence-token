@@ -1,0 +1,25 @@
+{
+  "contract": "ExhibitionLicence",
+  "address": "0x7237a855e4a77001715Db5954EBA5d5A7A392982",
+  "chainId": 11155111,
+  "codeMatchesTestedBuild": true,
+  "immutablePositionsIgnored": 11,
+  "settings": {
+    "settlement token is configured TestGBP": true,
+    "LICENSOR_ROLE is LICENSOR": true,
+    "REGISTRAR_ROLE is ADMIN": true,
+    "APPROVER_ROLE is APPROVER": true,
+    "OPERATOR_ROLE is OPERATOR": true,
+    "DEFAULT_ADMIN_ROLE is ADMIN": true,
+    "payout addresses": true,
+    "name and symbol": true
+  },
+  "deployment": {
+    "tx": "0x19b0e7b662f1383450f491bcb56bce71a8c25c83f3501c2c41d65f1d184e7aaa",
+    "block": 12444734,
+    "from": "0xAF6f8B464d366797A6F2d5b65d09D63fc7A52127",
+    "created": "0x7237a855e4a77001715Db5954EBA5d5A7A392982",
+    "status": 1,
+    "gasUsed": "24507852"
+  }
+}

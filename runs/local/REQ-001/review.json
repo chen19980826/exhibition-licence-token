@@ -1,0 +1,17 @@
+{
+  "recommendation": "APPROVE",
+  "reasons": [
+    "The model is shown in one named exhibition and visitors only look at it.",
+    "The applicant states that the file will not be copied or changed, so section 2(b) is not engaged."
+  ],
+  "quotes": [
+    {
+      "source": "request",
+      "text": "Visitors walk around the hall and look at it. We will not copy or change the file."
+    },
+    {
+      "source": "letter",
+      "text": "Visitors may view the model inside the exhibition."
+    }
+  ]
+}

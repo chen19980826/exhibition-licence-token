@@ -1,0 +1,6 @@
+{
+  "mode": "simulation, no transaction sent",
+  "blockNumber": 12445033,
+  "gateDecision": "REJECT",
+  "contractResponse": "reverts with RequestAlreadyUsed(0xcd4b13b647ad59009e940ce44473fec99ff18568e1ef7eafb1db85884255b6f1)"
+}
