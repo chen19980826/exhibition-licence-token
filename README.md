@@ -17,6 +17,8 @@ Academic prototype for IFTE0007 Assessment 2. One ERC-721 token records one non-
 
 The full lifecycle ran on Sepolia on 30 December 2026: three licences issued, one transferred and activated, one voluntary exit, and one full refund after the authorisation was withdrawn. [`evidence/sepolia/`](evidence/sepolia/README.md) lists every transaction, the final balances and the refused attempts. [`runs/sepolia/`](runs/sepolia/README.md) holds the eight agent reviews.
 
+After the lifecycle, Holder A sent 1 tGBP to each of four external test wallets. [`evidence/settlement-transfers/`](evidence/settlement-transfers/README.md) records these four transfers separately.
+
 `runs/local/` is an earlier rehearsal on a local chain (chain ID 31337), not testnet evidence.
 
 **Walkthrough video:** [`video/walkthrough.mp4`](https://github.com/chen19980826/exhibition-licence-token/blob/main/video/walkthrough.mp4) (4 min 28 s, English captions, no sound). If the page does not play it, use [this download link](https://github.com/chen19980826/exhibition-licence-token/raw/main/video/walkthrough.mp4). The agent reviews shown are the saved runs, not a live run. The recording and captions were produced with AI assistance.

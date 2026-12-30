@@ -1,0 +1,60 @@
+{
+  "chainId": 11155111,
+  "token": "0xf74AFd7A9D1592Df9fb02EffF2445f2eA2E23304",
+  "transfers": [
+    {
+      "block": 12445408,
+      "time": "2026-12-30T22:22:12.000Z",
+      "tx": "0x3dfc0f218c4ababce0e0ee95421695608af190e0c09c6aaa2a6a9c5c7412f6af",
+      "status": 1,
+      "sender": "HOLDER_A",
+      "from": "HOLDER_A",
+      "to": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "tGBP": "1.0"
+    },
+    {
+      "block": 12445410,
+      "time": "2026-12-30T22:22:36.000Z",
+      "tx": "0x10c5744b179b37ede54d94e2c836b4b70636c2facb9a0b332343e17b475c7ec3",
+      "status": 1,
+      "sender": "HOLDER_A",
+      "from": "HOLDER_A",
+      "to": "0x0742Dc236Fa2276d40dB2381d61CAE94b034B8Fc",
+      "tGBP": "1.0"
+    },
+    {
+      "block": 12445412,
+      "time": "2026-12-30T22:23:00.000Z",
+      "tx": "0x5618bb5ffa160b506cf71a75ecad4ef253e3ba56467de8d8c58fc9871284a8b8",
+      "status": 1,
+      "sender": "HOLDER_A",
+      "from": "HOLDER_A",
+      "to": "0xC9948BbD8e589D3cCBd9CB28D847dDbdC96C57D1",
+      "tGBP": "1.0"
+    },
+    {
+      "block": 12445414,
+      "time": "2026-12-30T22:23:24.000Z",
+      "tx": "0xefa765f0c12ab6950578934007a78dc009bc3dd9feb8572b1070fa7da25cdddf",
+      "status": 1,
+      "sender": "HOLDER_A",
+      "from": "HOLDER_A",
+      "to": "0xFb36eD3F4F08615120f664879b80B130D35ce7f3",
+      "tGBP": "1.0"
+    }
+  ],
+  "balancesAtBlock": 12445421,
+  "balances": {
+    "ADMIN": "0.0",
+    "LICENSOR": "48.0",
+    "APPROVER": "0.0",
+    "OPERATOR": "24.0",
+    "HOLDER_A": "179.0",
+    "HOLDER_B": "145.0",
+    "escrow": "0.0",
+    "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18": "1.0",
+    "0x0742Dc236Fa2276d40dB2381d61CAE94b034B8Fc": "1.0",
+    "0xC9948BbD8e589D3cCBd9CB28D847dDbdC96C57D1": "1.0",
+    "0xFb36eD3F4F08615120f664879b80B130D35ce7f3": "1.0"
+  }
+}
