@@ -19,7 +19,7 @@ The full lifecycle ran on Sepolia on 30 December 2026: three licences issued, on
 
 `runs/local/` is an earlier rehearsal on a local chain (chain ID 31337), not testnet evidence.
 
-**Walkthrough video:** link to be added.
+**Walkthrough video:** [`video/walkthrough.mp4`](https://github.com/chen19980826/exhibition-licence-token/blob/main/video/walkthrough.mp4) (4 min 28 s, English captions, no sound). If the page does not play it, use [this download link](https://github.com/chen19980826/exhibition-licence-token/raw/main/video/walkthrough.mp4). The agent reviews shown are the saved runs, not a live run. The recording and captions were produced with AI assistance.
 
 ## Run the tests
 
@@ -94,6 +94,7 @@ Unactivated licences transfer only to eligible holders. Active licences do not t
 - A document hash shows whether a file changed. It cannot prove that the authorisation is genuine.
 - The admin can assign roles. A real deployment would need a multisignature wallet or timelock.
 - An approver and operator acting together could charge an eligible holder who has left a tGBP allowance open. Holders should allow exactly 60 tGBP for each request.
+- The purpose review does not follow a licence on resale. The contract checks that the buyer is eligible, but nobody reviews the buyer's purpose, and activation accepts any exhibition ID.
 - Payment for a secondary transfer happens outside this contract and is not atomic.
 - The example requests were written for this prototype by its developers, so they show the workflow and do not measure the agent's accuracy.
 - After activation there is no refund, and the contract cannot compel delivery of the model.
